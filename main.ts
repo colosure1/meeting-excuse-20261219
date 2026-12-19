@@ -1,5 +1,6 @@
 // Missing-meeting excuse entry: one English sentence, at most 20 words.
-// The calendar invite gets framed as the one who stood him up.
+// The calendar invite gets framed as the one who stood him up,
+// which makes the absence a mutual breakup, not a no-show.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -14,4 +15,4 @@ if (words > 20) {
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), line + "\n", "utf8");
-console.log(`entry ready: ${words} words`);
+console.log(`entry ready: ${words} words, invite still has not texted back`);
